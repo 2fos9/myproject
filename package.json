@@ -1,0 +1,24 @@
+{
+  "name": "bilingual-ai-tools-hub",
+  "version": "1.0.0",
+  "description": "A bilingual AI tools website supporting English and Arabic",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "dev": "python -m http.server 8000",
+    "build": "echo 'No build process needed - files are ready for deployment'"
+  },
+  "keywords": [
+    "ai-tools",
+    "bilingual",
+    "arabic",
+    "english",
+    "rtl",
+    "website",
+    "translation"
+  ],
+  "author": "AI Tools Hub",
+  "license": "MIT",
+  "devDependencies": {},
+  "dependencies": {}
+}

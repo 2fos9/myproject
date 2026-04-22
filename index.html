@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Tools Hub - Your Collection of AI-Powered Utilities</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-brand">
+                    <i class="fas fa-robot"></i>
+                    <span>AI Tools Hub</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link" data-en="Home" data-ar="الرئيسية">Home</a></li>
+                    <li><a href="#tools" class="nav-link" data-en="Tools" data-ar="الأدوات">Tools</a></li>
+                    <li><a href="#about" class="nav-link" data-en="About" data-ar="حول">About</a></li>
+                </ul>
+                <div class="language-toggle">
+                    <button class="lang-btn" onclick="toggleLanguage()">
+                        <span class="lang-icon">EN</span>
+                    </button>
+                </div>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1 class="hero-title" data-en="Welcome to AI Tools Hub" data-ar="مرحباً بك في مركز أدوات الذكاء الاصطناعي">Welcome to AI Tools Hub</h1>
+                    <p class="hero-subtitle" data-en="Discover and use powerful AI-powered tools to enhance your productivity and creativity" data-ar="اكتشف واستخدم أدوات الذكاء الاصطناعي القوية لتعزيز إنتاجيتك وإبداعك">Discover and use powerful AI-powered tools to enhance your productivity and creativity</p>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <span class="stat-number">8</span>
+                            <span class="stat-label" data-en="AI Tools" data-ar="أدوات الذكاء الاصطناعي">AI Tools</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">Free</span>
+                            <span class="stat-label" data-en="To Use" data-ar="للاستخدام">To Use</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">24/7</span>
+                            <span class="stat-label" data-en="Available" data-ar="متاحة">Available</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="floating-icons">
+                        <i class="fas fa-brain"></i>
+                        <i class="fas fa-code"></i>
+                        <i class="fas fa-palette"></i>
+                        <i class="fas fa-language"></i>
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="tools" class="tools-section">
+            <div class="container">
+                <h2 class="section-title" data-en="AI Tools Collection" data-ar="مجموعة أدوات الذكاء الاصطناعي">AI Tools Collection</h2>
+                <div class="tools-grid">
+                    <!-- Text Generator Tool -->
+                    <div class="tool-card" data-tool="text-generator">
+                        <div class="tool-header">
+                            <i class="fas fa-pen-fancy"></i>
+                            <h3 data-en="Text Generator" data-ar="مولد النصوص">Text Generator</h3>
+                        </div>
+                        <p class="tool-description" data-en="Generate creative text, stories, and content using AI" data-ar="إنشاء نصوص إبداعية وقصص ومحتوى باستخدام الذكاء الاصطناعي">Generate creative text, stories, and content using AI</p>
+                        <button class="tool-btn" onclick="openTool('text-generator')" data-en="Launch Tool" data-ar="تشغيل الأداة">Launch Tool</button>
+                    </div>
+
+                    <!-- Image Generator Tool -->
+                    <div class="tool-card" data-tool="image-generator">
+                        <div class="tool-header">
+                            <i class="fas fa-image"></i>
+                            <h3 data-en="Image Generator" data-ar="مولد الصور">Image Generator</h3>
+                        </div>
+                        <p class="tool-description" data-en="Create stunning images from text descriptions" data-ar="إنشاء صور مذهلة من الأوصاف النصية">Create stunning images from text descriptions</p>
+                        <button class="tool-btn" onclick="openTool('image-generator')" data-en="Launch Tool" data-ar="تشغيل الأداة">Launch Tool</button>
+                    </div>
+
+                    <!-- Code Generator Tool -->
+                    <div class="tool-card" data-tool="code-generator">
+                        <div class="tool-header">
+                            <i class="fas fa-code"></i>
+                            <h3 data-en="Code Generator" data-ar="مولد الأكواد">Code Generator</h3>
+                        </div>
+                        <p class="tool-description" data-en="Generate code snippets and solutions" data-ar="إنشاء مقتطفات الأكواد والحلول البرمجية">Generate code snippets and solutions</p>
+                        <button class="tool-btn" onclick="openTool('code-generator')" data-en="Launch Tool" data-ar="تشغيل الأداة">Launch Tool</button>
+                    </div>
+
+                    <!-- Translation Tool -->
+                    <div class="tool-card" data-tool="translator">
+                        <div class="tool-header">
+                            <i class="fas fa-language"></i>
+                            <h3 data-en="AI Translator" data-ar="مترجم الذكاء الاصطناعي">AI Translator</h3>
+                        </div>
+                        <p class="tool-description" data-en="Translate text between multiple languages" data-ar="ترجمة النصوص بين لغات متعددة">Translate text between multiple languages</p>
+                        <button class="tool-btn" onclick="openTool('translator')" data-en="Launch Tool" data-ar="تشغيل الأداة">Launch Tool</button>
+                    </div>
+
+                    <!-- Summarizer Tool -->
+                    <div class="tool-card" data-tool="summarizer">
+                        <div class="tool-header">
+                            <i class="fas fa-compress-alt"></i>
+                            <h3 data-en="Text Summarizer" data-ar="ملخص النصوص">Text Summarizer</h3>
+                        </div>
+                        <p class="tool-description" data-en="Summarize long texts into key points" data-ar="تلخيص النصوص الطويلة إلى نقاط رئيسية">Summarize long texts into key points</p>
+                        <button class="tool-btn" onclick="openTool('summarizer')" data-en="Launch Tool" data-ar="تشغيل الأداة">Launch Tool</button>
+                    </div>
+
+                    <!-- Sentiment Analysis Tool -->
+                    <div class="tool-card" data-tool="sentiment">
+                        <div class="tool-header">
+                            <i class="fas fa-smile"></i>
+                            <h3 data-en="Sentiment Analysis" data-ar="تحليل المشاعر">Sentiment Analysis</h3>
+                        </div>
+                        <p class="tool-description" data-en="Analyze emotions in text content" data-ar="تحليل العواطف في المحتوى النصي">Analyze emotions in text content</p>
+                        <button class="tool-btn" onclick="openTool('sentiment')" data-en="Launch Tool" data-ar="تشغيل الأداة">Launch Tool</button>
+                    </div>
+
+                    <!-- Keyword Extractor Tool -->
+                    <div class="tool-card" data-tool="keywords">
+                        <div class="tool-header">
+                            <i class="fas fa-key"></i>
+                            <h3 data-en="Keyword Extractor" data-ar="مستخرج الكلمات المفتاحية">Keyword Extractor</h3>
+                        </div>
+                        <p class="tool-description" data-en="Extract important keywords from text" data-ar="استخراج الكلمات المفتاحية المهمة من النص">Extract important keywords from text</p>
+                        <button class="tool-btn" onclick="openTool('keywords')" data-en="Launch Tool" data-ar="تشغيل الأداة">Launch Tool</button>
+                    </div>
+
+                    <!-- Math Solver Tool -->
+                    <div class="tool-card" data-tool="math">
+                        <div class="tool-header">
+                            <i class="fas fa-calculator"></i>
+                            <h3 data-en="Math Solver" data-ar="حل المسائل الرياضية">Math Solver</h3>
+                        </div>
+                        <p class="tool-description" data-en="Solve mathematical problems with AI" data-ar="حل المسائل الرياضية باستخدام الذكاء الاصطناعي">Solve mathematical problems with AI</p>
+                        <button class="tool-btn" onclick="openTool('math')" data-en="Launch Tool" data-ar="تشغيل الأداة">Launch Tool</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about-section">
+            <div class="container">
+                <h2 class="section-title" data-en="About AI Tools Hub" data-ar="حول مركز أدوات الذكاء الاصطناعي">About AI Tools Hub</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p data-en="AI Tools Hub is your one-stop destination for powerful AI-powered utilities. We bring together cutting-edge artificial intelligence tools to help you work smarter, not harder." data-ar="مركز أدوات الذكاء الاصطناعي هو وجهتك الشاملة للأدوات القوية المدعومة بالذكاء الاصطناعي. نجمع معاً أحدث أدوات الذكاء الاصطناعي لمساعدتك على العمل بذكاء أكبر، وليس بجهد أكبر.">AI Tools Hub is your one-stop destination for powerful AI-powered utilities. We bring together cutting-edge artificial intelligence tools to help you work smarter, not harder.</p>
+                        <p data-en="Whether you're a content creator, developer, researcher, or just someone curious about AI, our collection of tools is designed to make complex tasks simple and accessible to everyone." data-ar="سواء كنت صانع محتوى، أو مطوراً، أو باحثاً، أو مجرد شخص فضولي حول الذكاء الاصطناعي، فإن مجموعة أدواتنا مصممة لجعل المهام المعقدة بسيطة ومتاحة للجميع.">Whether you're a content creator, developer, researcher, or just someone curious about AI, our collection of tools is designed to make complex tasks simple and accessible to everyone.</p>
+                        <div class="features">
+                            <div class="feature">
+                                <i class="fas fa-bolt"></i>
+                                <span data-en="Fast & Efficient" data-ar="سريع وفعال">Fast & Efficient</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-shield-alt"></i>
+                                <span data-en="Secure & Private" data-ar="آمن وخاص">Secure & Private</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-mobile-alt"></i>
+                                <span data-en="Mobile Friendly" data-ar="ملائم للهاتف المحمول">Mobile Friendly</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-image">
+                        <div class="tech-stack">
+                            <i class="fab fa-html5"></i>
+                            <i class="fab fa-css3-alt"></i>
+                            <i class="fab fa-js"></i>
+                            <i class="fas fa-brain"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Tool Modal -->
+    <div id="toolModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modalTitle">Tool Name</h2>
+                <button class="close-btn" onclick="closeTool()">&times;</button>
+            </div>
+            <div class="modal-body" id="modalBody">
+                <!-- Tool content will be dynamically inserted here -->
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <i class="fas fa-robot"></i>
+                    <span data-en="AI Tools Hub" data-ar="مركز أدوات الذكاء الاصطناعي">AI Tools Hub</span>
+                </div>
+                <p data-en="&copy; 2024 AI Tools Hub. Powered by cutting-edge AI technology." data-ar="&copy; 2024 مركز أدوات الذكاء الاصطناعي. مدعوم بتقنية الذكاء الاصطناعي المتقدمة.">&copy; 2024 AI Tools Hub. Powered by cutting-edge AI technology.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
